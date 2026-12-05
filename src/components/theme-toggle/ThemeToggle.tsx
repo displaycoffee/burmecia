@@ -2,7 +2,7 @@
 import './styles/theme-toggle.scss';
 
 /* Packages */
-import type { ThemeMode } from '@displaycoffee/tokens';
+import type { ThemeMode } from '@displaycoffee/burmecia/tokens';
 import { useState } from 'react';
 
 /* Scripts */
