@@ -2,7 +2,7 @@
 	"name": "burmecia",
 	"displayName": "Burmecia",
 	"description": "Burmecia - A React/TypeScript Boilerplate.",
-	"version": "4.0.0",
+	"version": "4.5.0",
 	"main": "bundle.js",
 	"type": "module",
 	"keywords": [],
