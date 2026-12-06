@@ -1,4 +1,4 @@
-# Burmecia - version 4.0.0
+# Burmecia - version 4.5.0
 
 React-based template to create projects. It is not very "pretty" and contains very basic styles so that the template may be used as a boilerplate to create something better. [Preview here.](https://burmecia.display.coffee)
 
